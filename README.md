@@ -176,7 +176,7 @@ The desktop app checks this repo when it starts and every 6 hours. It downloads 
 
 This repository hosts release builds only.
 
-🤖 **AI-assisted, not vibe-coded.** AI helped write the code. Every feature was planned, reviewed and tested by a human.
+🤖 **AI-assisted, not vibe-coded.** AI helped write the code. Every feature was planned, reviewed and tested by Me.
 
 **© 2026 Spears [Shattered Skies]. All rights reserved.**
 No permission is granted to copy, modify, or distribute this software.
