@@ -6,9 +6,9 @@
 
 ![Version](https://img.shields.io/badge/version-1.1.0-d4af37?style=flat-square)
 ![Windows](https://img.shields.io/badge/Windows-supported-6366f1?style=flat-square)
-![SteamOS](https://img.shields.io/badge/SteamOS%20%2F%20Linux-WIP-orange?style=flat-square)
+![SteamOS](https://img.shields.io/badge/SteamOS%20%2F%20Linux-supported-6366f1?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-WIP-orange?style=flat-square)
-![License](https://img.shields.io/badge/license-all%20rights%20reserved-black?style=flat-square)
+![License](https://img.shields.io/badge/license-all%20rights%20reserved-b8921f?style=flat-square&labelColor=000000&logo=shield&logoColor=d4af37)
 
 </div>
 
@@ -138,11 +138,11 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 | Platform | Format | Status | Updates |
 |---|---|---|---|
 | Windows | Installer (.exe) | ✅ Ready | Automatic |
-| SteamOS / Linux | AppImage | 🚧 Work in progress | Automatic |
+| SteamOS / Linux | AppImage | ✅ Ready | Automatic |
 | Android | APK | 🚧 Work in progress | In-app notice |
 | Phone home screen | Web app | 🚧 Work in progress | On re-upload |
 
-> 🚧 **Linux and Android builds are still being tested.** Expect rough edges, and builds may be missing from some releases.
+> 🚧 **Android and the phone web app are still being tested.** Expect rough edges, and these builds may be missing from some releases.
 
 ---
 
@@ -150,9 +150,20 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 
 Get the latest build from **[Releases](../../releases/latest)**.
 
+### 🪟 Windows
 1. Download `ShatteredSkiesAIHUB-Setup-x.x.x.exe`
 2. Run it. If Windows shows "Windows protected your PC", choose **More info → Run anyway** (the installer isn't code-signed).
-3. Open **Settings**, paste your OpenRouter key (from openrouter.ai) or add a direct key, and start chatting. To try it at no cost, turn on **Include free models**.
+
+### 🐧 SteamOS / Linux
+1. Download `ShatteredSkiesAIHUB.AppImage` and move it somewhere permanent, such as `~/Applications`
+2. Make it runnable: right-click → **Properties → Permissions → Is executable**, or run `chmod +x ShatteredSkiesAIHUB.AppImage`
+3. Double-click it to start
+4. **Steam Deck Game Mode:** in Desktop Mode open Steam → **Games → Add a Non-Steam Game**, then browse to the AppImage
+
+> If it won't open, run it with `--appimage-extract-and-run`. If the window is blank, add `--no-sandbox`.
+
+### 🚀 First run
+Open **Settings**, paste your OpenRouter key (from openrouter.ai) or add a direct key, and start chatting. To try it at no cost, turn on **Include free models**.
 
 ---
 
@@ -168,7 +179,7 @@ Get the latest build from **[Releases](../../releases/latest)**.
 
 ## 🔄 Updates
 
-The desktop app checks this repo when it starts and every 6 hours. It downloads new versions in the background and shows **Restart now** when they're ready. If you choose Later, the update installs the next time you quit. Automatic checks can be turned off in **Settings → Updates**.
+The desktop apps (Windows and SteamOS / Linux) check this repo when they start and every 6 hours. They download new versions in the background and show **Restart now** when they're ready. If you choose Later, the update installs the next time you quit. Automatic checks can be turned off in **Settings → Updates**.
 
 ---
 
@@ -176,7 +187,7 @@ The desktop app checks this repo when it starts and every 6 hours. It downloads 
 
 This repository hosts release builds only.
 
-🤖 **AI-assisted, not vibe-coded.** AI helped write the code. Every feature was planned, reviewed and tested by Me.
+🤖 **AI-assisted, not vibe-coded.** AI helped write the code. Every feature was planned, reviewed and tested by a human.
 
 **© 2026 Spears [Shattered Skies]. All rights reserved.**
 No permission is granted to copy, modify, or distribute this software.
