@@ -199,6 +199,9 @@ The app checks for new versions once a day and offers the new APK in the app. Ch
 3. Double-click it to run. If it doesn't start, install `libfuse2` (for example `sudo apt install libfuse2`), or run it with `--appimage-extract-and-run`.
 4. **Steam Deck:** in Desktop Mode, add it to Steam with **Games → Add a Non-Steam Game** to launch it from Game Mode.
 
+- **Tray icon on GNOME** needs a tray extension (such as AppIndicator); KDE and SteamOS show it already.
+- **Auto-update** works when you launch the app from the AppImage file itself, not from an extracted copy.
+
 ---
 
 ## 🔒 Privacy
