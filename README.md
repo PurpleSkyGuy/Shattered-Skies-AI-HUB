@@ -8,7 +8,7 @@
 ![Windows](https://img.shields.io/badge/Windows-supported-6366f1?style=flat-square)
 ![SteamOS](https://img.shields.io/badge/SteamOS%20%2F%20Linux-supported-6366f1?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-WIP-orange?style=flat-square)
-![License](https://img.shields.io/badge/license-all%20rights%20reserved-b8921f?style=flat-square&labelColor=000000&logo=shield&logoColor=d4af37)
+![License](https://img.shields.io/badge/license-all%20rights%20reserved-dc2626?style=flat-square&labelColor=000000&logo=shield&logoColor=dc2626)
 
 </div>
 
@@ -187,7 +187,7 @@ The desktop apps (Windows and SteamOS / Linux) check this repo when they start a
 
 This repository hosts release builds only.
 
-🤖 **AI-assisted, not vibe-coded.** AI helped write the code. Every feature was planned, reviewed and tested by a Me.
+🤖 **AI-assisted, not vibe-coded.** AI helped write the code. Every feature was planned, reviewed and tested by me.
 
 **© 2026 Spears [Shattered Skies]. All rights reserved.**
 No permission is granted to copy, modify, or distribute this software.
