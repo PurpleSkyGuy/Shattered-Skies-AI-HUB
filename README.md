@@ -4,10 +4,10 @@
 
 **Every top AI model. One window. Priced clearly.**
 
-![Version](https://img.shields.io/badge/version-1.1.0-d4af37?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.1.0-f0e08f?style=flat-square)
 ![Windows](https://img.shields.io/badge/Windows-supported-6366f1?style=flat-square)
 ![SteamOS](https://img.shields.io/badge/SteamOS%20%2F%20Linux-supported-6366f1?style=flat-square)
-![Android](https://img.shields.io/badge/Android-WIP-orange?style=flat-square)
+![Android](https://img.shields.io/badge/Android-WIP-86efac?style=flat-square)
 ![License](https://img.shields.io/badge/license-all%20rights%20reserved-fca5a5?style=flat-square&labelColor=000000&logo=shield&logoColor=dc2626)
 
 </div>
