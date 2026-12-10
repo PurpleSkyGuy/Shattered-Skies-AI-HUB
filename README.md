@@ -4,7 +4,7 @@
 
 **Every top AI model. One window. Priced clearly.**
 
-![Version](https://img.shields.io/badge/version-1.1.0-f0e08f?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.1.1-f0e08f?style=flat-square)
 ![Windows](https://img.shields.io/badge/Windows-supported-6366f1?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-supported-6366f1?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-WIP-86efac?style=flat-square)
@@ -16,7 +16,7 @@
 
 ## What it is
 
-Shattered Skies AI HUB is a private desktop and mobile chat app that puts ChatGPT, Claude, Gemini, DeepSeek, Grok and 10 more AI companies in a single interface. Instead of paying for several subscriptions, you pay only for what you use. The app routes each question to the cheapest model that can handle it, and it shows exactly what every reply cost.
+Shattered Skies AI HUB is a desktop and mobile chat app that puts ChatGPT, Claude, Gemini, DeepSeek, Grok and 10 more AI companies in a single interface, plus free local models running on your own PC. Instead of paying for several subscriptions, you pay only for what you use. The app routes each question to the cheapest model that can handle it, shows what a message will cost before you send it, and shows exactly what every reply cost.
 
 Everything runs on your device. There are no accounts, no servers and no tracking. Your keys and chats never leave your machine except to reach the AI provider you chose.
 
@@ -25,9 +25,13 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 ## ✨ Highlights
 
 - 🧠 **15 AI companies, hundreds of models**, plus a live list of every free model
-- 💰 **Cheapest-first routing**, so simple questions never hit expensive models
-- 📊 **Cost on every reply**, with savings measured against Premium models
-- 🛑 **Spending cap** that automatically steps down to cheaper models
+- 🏠 **Local models** through Ollama or LM Studio: $0, and nothing leaves your PC
+- 💰 **Cheapest-first routing** that learns from your 👍 / 👎
+- 🔮 **Cost preview** before you send, on Budget, Balanced and Premium
+- 🛑 **3-hour cap plus daily and monthly budgets** that step down to cheaper models
+- 📈 **Savings report** and **price-drop alerts**
+- 🌿 **Answer branching**, **second opinions**, **personas** and a **/ prompt library**
+- 📌 **Pins, folders and tags**, 👻 **temporary chats** and **PDF export**
 - 📎 **Files, PDFs and images**, read on your device
 - 🎙️ **Voice in and out**, with dictation that works offline
 - 🔄 **Auto-updates** on desktop
@@ -38,27 +42,35 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 
 | Mode | How it works |
 |---|---|
-| **Manual** | You pick the company and the model. Your favorite models are pinned at the top. |
+| **Manual** | You pick the company and the model. Favorites are pinned at the top. Local models live here too. |
 | **Auto-pick** | Reads your prompt (code, writing, reasoning, long document or quick fact) and how hard it is, then picks the best-suited company and price tier. No extra cost to decide. |
 | **Cascade** | Starts with the cheapest suitable model and climbs only if the answer fails quality checks: empty, cut off, refused, too short, or code requested but missing. Hard prompts skip straight to Premium. |
 | **Compare** | Sends one question to up to 3 free models side by side. Pick the answer you like and keep chatting from it. Always free. |
 
+**Learns what you like.** Rate replies 👍 or 👎. Two net 👍 for a company on a kind of question adds it to Auto-pick's shortlist, and two net 👎 drops it. Ratings stay on your device and can be reset any time.
+
 **Automatic fallbacks.** If a free model is busy or rate limited, the app retries other free models (0 to 5 tries, your choice). If a paid model fails, it steps down a tier instead of leaving you with an error. Every switch is shown in the reply.
 
-**Retry with another tier.** One click re-asks the last question at Budget, Balanced or Premium and replaces the answer.
+**Retry with another tier.** One click re-asks at Budget, Balanced or Premium. Earlier answers are kept, so you can flip between them with ◀ 1/3 ▶.
+
+**Second opinion.** One click asks a model from a different company to check the last answer and point out mistakes.
 
 ---
 
 ## 💰 Cost control
 
-- **Price tiers:** Budget, Balanced and Premium, worked out per company from live prices, plus Free
+- **Cost preview:** a line under the message box estimates the cost before you send, shows which model Auto-pick would use, and prices the same message on Budget, Balanced and Premium
+- **Price tiers:** Budget, Balanced and Premium, worked out per company from live prices, plus Free and Local
 - **Per-reply cost and savings,** compared with the median Premium model
 - **Top bar totals:** actual spend, Premium baseline, total saved and spend in the last 3 hours
 - **3-hour spending cap:** at 70% of the cap Premium is turned off, and at 90% only Budget models run
-- **Context budget:** long chats send only the newest messages that fit your token budget and shorten very long older ones, so every message doesn't re-send the whole chat
-- **Big-message warning** with an estimated cost before you send
+- **Daily and monthly budgets:** a warning at 80%, Budget models only at 100% until midnight or the 1st
+- **Savings report:** "This month: $3.20 spent, $41 saved vs Premium", plus today and all time
+- **Price-drop alerts:** a note when a model gets 20%+ cheaper or a new one beats its tier
+- **Context budget:** long chats send only the newest messages that fit your token budget and shorten very long older ones
 - **Long-chat nudge:** one click starts a new chat seeded with a summary written by the cheapest available model
-- **Usage page:** spend per day for the last 14 days, spend per model, and tokens in and out
+- **Usage page:** spend per day for the last 14 days, spend per model, tokens in and out, and price changes
+- **OpenRouter credit:** the Credits button opens your balance page, and Settings shows your balance (when OpenRouter shares it) and your key's spending limit
 - **Presets:** save a mode, model, short instruction and tier cap, and switch with one click
 
 ---
@@ -71,6 +83,8 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 
 **Direct keys (optional):** add your own key for any of 14 providers to call them directly and skip the gateway fee. Keys are checked as you add them. You can also add any **custom OpenAI-compatible provider** by its address.
 
+**Local models (desktop):** one-click setup for **Ollama** and **LM Studio**, or any local app at `http://localhost:PORT/v1`. No key, no cost, fully private.
+
 **Live model list:** the catalog refreshes on its own (every 30 minutes by default), so new models show up without an app update.
 
 ---
@@ -80,6 +94,8 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 - **Streaming replies** with Markdown, tables and syntax-highlighted code with copy buttons
 - **Stop** a reply mid-way (button or Esc) and keep what was written
 - **Edit and resend** any message. Replies after it are replaced.
+- **Personas:** pick a saved role per chat (Coding buddy, Editor, Teacher, or your own)
+- **Prompt library:** type `/` for saved prompts like `/summarize`, `/fix-code`, `/eli5` and `/translate`, or add your own
 - **Favorites:** star models to pin them in a group at the top
 - **Global instruction** sent with every chat, or a separate one per preset
 - **Fine-tuning:** temperature, max reply length, send key (Enter or Ctrl+Enter)
@@ -102,10 +118,13 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 
 ## 🗂️ Organize and customize
 
-- **Chat history** saved locally, with rename and delete
-- **Search** across chat titles and message text, with snippets of each match
+- **Pinned chats** stay at the top
+- **Folders** you can collapse, rename or remove
+- **Tags** on any chat. Search `#tag` or click a tag to filter.
+- **👻 Temporary chats** are never saved or backed up. Only their cost is recorded, so budgets stay right.
+- **Search** across chat titles, tags and message text, with snippets of each match
 - **Backup and restore** all chats as a JSON file (keys are never included)
-- **Export** a single chat as Markdown
+- **Export** a single chat as Markdown or **PDF**
 - **Auto-delete** chats older than a set number of days
 - **Display:** font size (small, normal, large) and compact mode
 - **Erase all data** in one click
@@ -118,7 +137,7 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 - **Start with computer:** launches hidden in the tray (Windows and Linux)
 - **Remembers** window size and position
 - **Single instance:** opening it twice brings the existing window forward
-- **Host allow-list:** direct-key calls can only reach known provider addresses, and custom ones need your approval
+- **Host allow-list:** direct-key calls can only reach known provider addresses. Custom addresses and local ports need your approval.
 - **Auto-update** from this repo's releases
 
 ### ⌨️ Shortcuts
@@ -128,6 +147,7 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 | `Ctrl` + `N` | New chat |
 | `Ctrl` + `K` | Search chats |
 | `Ctrl` + `,` | Settings |
+| `/` | Prompt library (at the start of a message) |
 | `Ctrl` + `Enter` | Save an edited message |
 | `Esc` | Stop the reply or close a window |
 
@@ -142,7 +162,7 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 | Android | APK | 🚧 Work in progress | In-app notice |
 | Phone home screen | Web app | 🚧 Work in progress | On re-upload |
 
-> 🚧 **Android and the phone web app are still being tested.** Expect rough edges, and these builds may be missing from some releases.
+> 🚧 **Android is still being tested.** Expect rough edges, and builds may be missing from some releases. Local models are desktop only.
 
 ---
 
@@ -150,20 +170,16 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 
 Get the latest build from **[Releases](../../releases/latest)**.
 
-### 🪟 Windows
+### Windows
 1. Download `ShatteredSkiesAIHUB-Setup-x.x.x.exe`
 2. Run it. If Windows shows "Windows protected your PC", choose **More info → Run anyway** (the installer isn't code-signed).
+3. Open **Settings**, paste your OpenRouter key (from openrouter.ai) or add a direct key, and start chatting. To try it at no cost, turn on **Include free models**, or add Ollama for local models.
 
-### 🐧 Linux (incl. Steam Deck)
-1. Download `ShatteredSkiesAIHUB.AppImage` and move it somewhere permanent, such as `~/Applications`
-2. Make it runnable: right-click → **Properties → Permissions → Is executable**, or run `chmod +x ShatteredSkiesAIHUB.AppImage`
-3. Double-click it to start
-4. **Steam Deck Game Mode:** in Desktop Mode open Steam → **Games → Add a Non-Steam Game**, then browse to the AppImage
-
-> If it won't open, install `libfuse2` (needed on some newer distros, such as Ubuntu 22.04+), or run it with `--appimage-extract-and-run`. If the window is blank, add `--no-sandbox`.
-
-### 🚀 First run
-Open **Settings**, paste your OpenRouter key (from openrouter.ai) or add a direct key, and start chatting. To try it at no cost, turn on **Include free models**.
+### Linux (incl. SteamOS)
+1. Download `ShatteredSkiesAIHUB.AppImage`
+2. Make it executable: right-click it, go to **Properties → Permissions** and turn on **Allow executing file as program** (or run `chmod +x ShatteredSkiesAIHUB.AppImage`)
+3. Double-click it to run. If it doesn't start, install `libfuse2` (for example `sudo apt install libfuse2`), or run it with `--appimage-extract-and-run`.
+4. **Steam Deck:** in Desktop Mode, add it to Steam with **Games → Add a Non-Steam Game** to launch it from Game Mode.
 
 ---
 
@@ -172,14 +188,16 @@ Open **Settings**, paste your OpenRouter key (from openrouter.ai) or add a direc
 - API keys, chats, settings and images are stored **only on your device**
 - No accounts, servers, analytics or tracking
 - Requests go straight from your device to the AI provider you picked
-- Backups contain chats only, never keys
+- Local models never leave your computer
+- Backups contain chats only, never keys or temporary chats
+- PDF export runs offline, with no outside content loaded
 - Free models may log prompts, so keep private data out of them
 
 ---
 
 ## 🔄 Updates
 
-The desktop apps (Windows and Linux) check this repo when they start and every 6 hours. They download new versions in the background and show **Restart now** when they're ready. If you choose Later, the update installs the next time you quit. Automatic checks can be turned off in **Settings → Updates**.
+The desktop app checks this repo when it starts and every 6 hours. It downloads new versions in the background and shows **Restart now** when they're ready. If you choose Later, the update installs the next time you quit. Automatic checks can be turned off in **Settings → Updates**.
 
 ---
 
