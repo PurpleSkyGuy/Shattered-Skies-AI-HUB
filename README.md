@@ -7,7 +7,7 @@
 ![Version](https://img.shields.io/badge/version-1.1.1-f0e08f?style=flat-square)
 ![Windows](https://img.shields.io/badge/Windows-supported-6366f1?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-supported-6366f1?style=flat-square)
-![Android](https://img.shields.io/badge/Android-WIP-86efac?style=flat-square)
+![Android](https://img.shields.io/badge/Android-supported-6366f1?style=flat-square)
 ![License](https://img.shields.io/badge/license-all%20rights%20reserved-fca5a5?style=flat-square&labelColor=000000&logo=shield&logoColor=dc2626)
 
 </div>
@@ -16,7 +16,7 @@
 
 ## What it is
 
-Shattered Skies AI HUB is a desktop and mobile chat app that puts ChatGPT, Claude, Gemini, DeepSeek, Grok and 10 more AI companies in a single interface, plus free local models running on your own PC. Instead of paying for several subscriptions, you pay only for what you use. The app routes each question to the cheapest model that can handle it, shows what a message will cost before you send it, and shows exactly what every reply cost.
+Shattered Skies AI HUB is a chat app for Windows, Linux and Android that puts ChatGPT, Claude, Gemini, DeepSeek, Grok and 10 more AI companies in a single interface, plus free local models running on your own PC. Instead of paying for several subscriptions, you pay only for what you use. The app routes each question to the cheapest model that can handle it, shows what a message will cost before you send it, and shows exactly what every reply cost.
 
 Everything runs on your device. There are no accounts, no servers and no tracking. Your keys and chats never leave your machine except to reach the AI provider you chose.
 
@@ -131,6 +131,15 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 
 ---
 
+## 📱 Android
+
+- **Phone and tablet layouts:** stats, model pickers and modes get their own rows on narrow screens; tablets in landscape keep the chat list open
+- **Update notice** in the app when a new APK is released
+- **PDF export** saves a print-ready page you can share to Save as PDF
+- Everything else works the same as desktop, except local models
+
+---
+
 ## 🖥️ Desktop extras
 
 - **System tray:** closing the window hides the app, and the tray menu reopens or quits it
@@ -159,10 +168,10 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 |---|---|---|---|
 | Windows | Installer (.exe) | ✅ Ready | Automatic |
 | Linux (incl. SteamOS) | AppImage | ✅ Ready | Automatic |
-| Android | APK | 🚧 Work in progress | In-app notice |
+| Android (phones and tablets) | APK | ✅ Ready | In-app notice |
 | Phone home screen | Web app | 🚧 Work in progress | On re-upload |
 
-> 🚧 **Android is still being tested.** Expect rough edges, and builds may be missing from some releases. Local models are desktop only.
+> 🚧 **The phone home-screen web app is still being tested.** Local models (Ollama, LM Studio) work on desktop only.
 
 ---
 
@@ -174,6 +183,15 @@ Get the latest build from **[Releases](../../releases/latest)**.
 1. Download `ShatteredSkiesAIHUB-Setup-x.x.x.exe`
 2. Run it. If Windows shows "Windows protected your PC", choose **More info → Run anyway** (the installer isn't code-signed).
 3. Open **Settings**, paste your OpenRouter key (from openrouter.ai) or add a direct key, and start chatting. To try it at no cost, turn on **Include free models**, or add Ollama for local models.
+
+### Android
+1. On the phone, open **[Releases](../../releases/latest)** and download `ShatteredSkiesAIHUB-x.x.x.apk` under Assets. If Chrome warns about the file, tap **Download anyway**.
+2. Tap the download (or find it in **Files › Downloads**).
+3. If installing is blocked, tap **Settings** and turn on **Allow from this source** for Chrome or Files, then go back.
+4. Tap **Install**. If Play Protect warns that the app is unrecognized, tap **More details › Install anyway** (it isn't on the Play Store).
+5. Open the app, tap **Add key** and paste your OpenRouter key, or turn on **Include free models** in Settings to try it free.
+
+The app checks for new versions once a day and offers the new APK in the app. Chats and settings carry over.
 
 ### Linux (incl. SteamOS)
 1. Download `ShatteredSkiesAIHUB.AppImage`
