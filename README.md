@@ -6,7 +6,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.1.0-f0e08f?style=flat-square)
 ![Windows](https://img.shields.io/badge/Windows-supported-6366f1?style=flat-square)
-![SteamOS](https://img.shields.io/badge/SteamOS%20%2F%20Linux-supported-6366f1?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-supported-6366f1?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-WIP-86efac?style=flat-square)
 ![License](https://img.shields.io/badge/license-all%20rights%20reserved-fca5a5?style=flat-square&labelColor=000000&logo=shield&logoColor=dc2626)
 
@@ -138,7 +138,7 @@ Everything runs on your device. There are no accounts, no servers and no trackin
 | Platform | Format | Status | Updates |
 |---|---|---|---|
 | Windows | Installer (.exe) | ✅ Ready | Automatic |
-| SteamOS / Linux | AppImage | ✅ Ready | Automatic |
+| Linux (incl. SteamOS) | AppImage | ✅ Ready | Automatic |
 | Android | APK | 🚧 Work in progress | In-app notice |
 | Phone home screen | Web app | 🚧 Work in progress | On re-upload |
 
@@ -154,13 +154,13 @@ Get the latest build from **[Releases](../../releases/latest)**.
 1. Download `ShatteredSkiesAIHUB-Setup-x.x.x.exe`
 2. Run it. If Windows shows "Windows protected your PC", choose **More info → Run anyway** (the installer isn't code-signed).
 
-### 🐧 SteamOS / Linux
+### 🐧 Linux (incl. Steam Deck)
 1. Download `ShatteredSkiesAIHUB.AppImage` and move it somewhere permanent, such as `~/Applications`
 2. Make it runnable: right-click → **Properties → Permissions → Is executable**, or run `chmod +x ShatteredSkiesAIHUB.AppImage`
 3. Double-click it to start
 4. **Steam Deck Game Mode:** in Desktop Mode open Steam → **Games → Add a Non-Steam Game**, then browse to the AppImage
 
-> If it won't open, run it with `--appimage-extract-and-run`. If the window is blank, add `--no-sandbox`.
+> If it won't open, install `libfuse2` (needed on some newer distros, such as Ubuntu 22.04+), or run it with `--appimage-extract-and-run`. If the window is blank, add `--no-sandbox`.
 
 ### 🚀 First run
 Open **Settings**, paste your OpenRouter key (from openrouter.ai) or add a direct key, and start chatting. To try it at no cost, turn on **Include free models**.
@@ -179,7 +179,7 @@ Open **Settings**, paste your OpenRouter key (from openrouter.ai) or add a direc
 
 ## 🔄 Updates
 
-The desktop apps (Windows and SteamOS / Linux) check this repo when they start and every 6 hours. They download new versions in the background and show **Restart now** when they're ready. If you choose Later, the update installs the next time you quit. Automatic checks can be turned off in **Settings → Updates**.
+The desktop apps (Windows and Linux) check this repo when they start and every 6 hours. They download new versions in the background and show **Restart now** when they're ready. If you choose Later, the update installs the next time you quit. Automatic checks can be turned off in **Settings → Updates**.
 
 ---
 
